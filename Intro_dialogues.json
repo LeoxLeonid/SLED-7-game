@@ -1,0 +1,242 @@
+[
+	{
+		"id": "MEM_001",
+		"stage": 1,
+		"type": "dialogue",
+		"character": "Курьер Кай",
+		"text": "СЛЕД-7? Хорошо, что ты пришёл. У меня есть кое-что, что ты должен увидеть.",
+		"next_id": "MEM_002"
+	},
+	{
+		"id": "MEM_002",
+		"stage": 1,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Ты говорил, что это срочно. Что случилось?",
+		"next_id": "MEM_003A"
+	},
+	{
+		"id": "MEM_003A",
+		"stage": 1,
+		"type": "dialogue",
+		"character": "Курьер Кай",
+		"text": "Я скопировал их данные, но они уже знают об этом.",
+		"next_id": "MEM_004A"
+	},
+	{
+		"id": "MEM_004A",
+		"stage": 1,
+		"type": "dialogue",
+		"character": "Неизвестный голос",
+		"text": "Цель подтверждена. Начинайте.",
+		"next_id": "MEM_005A"
+	},
+	{
+		"id": "MEM_005A",
+		"stage": 1,
+		"type": "dialogue",
+		"character": "Курьер Кай",
+		"text": "Сзади!",
+		"next_id": "MEM_003"
+	},
+	{
+		"id": "MEM_003",
+		"stage": 1,
+		"type": "system_error",
+		"character": "Система",
+		"text": "КРИТИЧЕСКАЯ ОШИБКА. ПОТЕРЯ СИГНАЛА.\nПОВРЕЖДЕНИЕ СЕКТОРА ПАМЯТИ #04.",
+		"next_id": "BOOT_001"
+	},
+	{
+		"id": "BOOT_001",
+		"stage": 2,
+		"type": "loading",
+		"character": "Система",
+		"text": "02:42 — аварийная перезагрузка СЛЕД-7.",
+		"next_id": "BOOT_002"
+	},
+	{
+		"id": "BOOT_002",
+		"stage": 2,
+		"type": "loading",
+		"character": "Система",
+		"text": "Проверка зрения и двигательных систем…",
+		"next_id": "BOOT_003"
+	},
+	{
+		"id": "BOOT_003",
+		"stage": 2,
+		"type": "loading",
+		"character": "Система",
+		"text": "Восстановление памяти…",
+		"next_id": "BOOT_004"
+	},
+	{
+		"id": "BOOT_004",
+		"stage": 2,
+		"type": "loading_warning",
+		"character": "Система",
+		"text": "Сектор памяти #04 повреждён.",
+		"next_id": "BOOT_005"
+	},
+	{
+		"id": "BOOT_005",
+		"stage": 2,
+		"type": "loading",
+		"character": "Система",
+		"text": "Модуль эхо-памяти готов к работе [Q].",
+		"next_id": "POL_001"
+	},
+	{
+		"id": "POL_001",
+		"stage": 2,
+		"type": "dialogue",
+		"character": "Система",
+		"text": "02:43. Полицейский отдел Ново-Китежа.",
+		"next_id": "POL_002"
+	},
+	{
+		"id": "POL_002",
+		"stage": 2,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Как я здесь оказался? Почему ничего не помню?",
+		"next_id": "POL_003"
+	},
+	{
+		"id": "POL_003",
+		"stage": 2,
+		"type": "dialogue",
+		"character": "Система",
+		"text": "Эхо-память [Q] восстанавливает события по обрывкам памяти и записям ближайших устройств. Данные могут быть неточными. При долгом сканировании возможен перегрев.",
+		"next_id": "POL_004"
+	},
+	{
+		"id": "POL_004",
+		"stage": 2,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Значит, я не могу полностью доверять даже собственным воспоминаниям.",
+		"next_id": "POL_005"
+	},
+	{
+		"id": "POL_005",
+		"stage": 2,
+		"type": "dialogue",
+		"character": "Система",
+		"text": "Внутренний отдел: приказ о деактивации СЛЕД-7.",
+		"next_id": "POL_006"
+	},
+	{
+		"id": "POL_006",
+		"stage": 2,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Что?.. За что?",
+		"next_id": "POL_007"
+	},
+	{
+		"id": "POL_007",
+		"stage": 3,
+		"type": "notification",
+		"character": "Система",
+		"text": "ВХОДЯЩИЙ ВЫЗОВ: НАПАРНИК МАРК",
+		"next_id": "DISP_001"
+	},
+	{
+		"id": "DISP_001",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "Напарник Марк",
+		"text": "Наконец-то! Я боялся, что ты больше не очнёшься.",
+		"next_id": "DISP_002"
+	},
+	{
+		"id": "DISP_002",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Марк, что произошло?",
+		"next_id": "DISP_003"
+	},
+	{
+		"id": "DISP_003",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "Напарник Марк",
+		"text": "В 02:15 во дворе стреляли в Кая. Он жив, сейчас в больнице. За минуту до выстрела камеры отключили с помощью твоего служебного ключа.",
+		"next_id": "DISP_004"
+	},
+	{
+		"id": "DISP_004",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Я почти ничего не помню. Кто меня сюда доставил?",
+		"next_id": "DISP_005"
+	},
+	{
+		"id": "DISP_005",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "Напарник Марк",
+		"text": "Патруль. Тебя нашли без сознания во дворе и доставили сюда на диагностику.",
+		"next_id": "DISP_006"
+	},
+	{
+		"id": "DISP_006",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Меня обвиняют в покушении?",
+		"next_id": "DISP_007"
+	},
+	{
+		"id": "DISP_007",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "Напарник Марк",
+		"text": "Да. Я задержал исполнение приказа, пока идёт диагностика. Проверь, что случилось. Найдём доказательства — я помогу.",
+		"next_id": "DISP_008"
+	},
+	{
+		"id": "DISP_008",
+		"stage": 3,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Понял. Мне нужно восстановить события той ночи.",
+		"next_id": "DISP_009"
+	},
+	{
+		"id": "DISP_009",
+		"stage": 3,
+		"type": "notification",
+		"character": "Система",
+		"text": "ДЕЛО №04 // ПОКУШЕНИЕ НА КУРЬЕРА КАЯ",
+		"next_id": "CRIME_001"
+	},
+	{
+		"id": "CRIME_001",
+		"stage": 4,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Двор Сектора 4… Здесь всё началось.",
+		"next_id": "CRIME_002"
+	},
+	{
+		"id": "CRIME_002",
+		"stage": 4,
+		"type": "dialogue",
+		"character": "Напарник Марк",
+		"text": "Журнал доступа ещё на сервере. И в допросной ждёт Кросс — его задержали возле «Неона».",
+		"next_id": "CRIME_003"
+	},
+	{
+		"id": "CRIME_003",
+		"stage": 4,
+		"type": "dialogue",
+		"character": "СЛЕД-7",
+		"text": "Начну с участка. А потом вернусь во двор.",
+		"next_id": "END"
+	}
+]
